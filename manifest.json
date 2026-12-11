@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "name":"QuizLab V6.0 — Ultimate Gamification Edition",
+  "short_name":"QuizLab",
+  "description":"Belajar, berkembang, dan berkompetisi secara sehat.",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"portrait-primary",
+  "background_color":"#090e1b",
+  "theme_color":"#0b1020",
+  "icons":[
+    {"src":"./assets/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./assets/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "6.0.0",
+  "bank_questions": 960,
+  "question_types": {
+    "multiple_choice": 480,
+    "true_false": 240,
+    "matching": 240
+  },
+  "grade_subject_groups": 24,
+  "questions_per_group": 40,
+  "materials": 72,
+  "created_by": "Luthfi",
+  "status": "Local learning app and PWA foundation; backend-dependent integrations are scaffolds and require setup."
+}

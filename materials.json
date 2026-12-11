@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "m-1-matematika-1",
+    "grade": 1,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 1: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-matematika-2",
+    "grade": 1,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 1: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-matematika-3",
+    "grade": 1,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 1: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-bahasa-1",
+    "grade": 1,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 1: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-bahasa-2",
+    "grade": 1,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 1: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-bahasa-3",
+    "grade": 1,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 1: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-ipas-1",
+    "grade": 1,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 1: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-ipas-2",
+    "grade": 1,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 1: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-ipas-3",
+    "grade": 1,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 1: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-pancasila-1",
+    "grade": 1,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 1: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-pancasila-2",
+    "grade": 1,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 1: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-1-pancasila-3",
+    "grade": 1,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 1: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-matematika-1",
+    "grade": 2,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 2: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-matematika-2",
+    "grade": 2,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 2: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-matematika-3",
+    "grade": 2,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 2: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-bahasa-1",
+    "grade": 2,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 2: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-bahasa-2",
+    "grade": 2,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 2: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-bahasa-3",
+    "grade": 2,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 2: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-ipas-1",
+    "grade": 2,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 2: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-ipas-2",
+    "grade": 2,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 2: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-ipas-3",
+    "grade": 2,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 2: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-pancasila-1",
+    "grade": 2,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 2: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-pancasila-2",
+    "grade": 2,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 2: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-2-pancasila-3",
+    "grade": 2,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 2: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-matematika-1",
+    "grade": 3,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 3: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-matematika-2",
+    "grade": 3,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 3: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-matematika-3",
+    "grade": 3,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 3: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-bahasa-1",
+    "grade": 3,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 3: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-bahasa-2",
+    "grade": 3,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 3: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-bahasa-3",
+    "grade": 3,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 3: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-ipas-1",
+    "grade": 3,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 3: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-ipas-2",
+    "grade": 3,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 3: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-ipas-3",
+    "grade": 3,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 3: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-pancasila-1",
+    "grade": 3,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 3: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-pancasila-2",
+    "grade": 3,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 3: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-3-pancasila-3",
+    "grade": 3,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 3: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-matematika-1",
+    "grade": 4,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 4: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-matematika-2",
+    "grade": 4,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 4: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-matematika-3",
+    "grade": 4,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 4: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-bahasa-1",
+    "grade": 4,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 4: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-bahasa-2",
+    "grade": 4,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 4: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-bahasa-3",
+    "grade": 4,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 4: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-ipas-1",
+    "grade": 4,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 4: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-ipas-2",
+    "grade": 4,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 4: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-ipas-3",
+    "grade": 4,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 4: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-pancasila-1",
+    "grade": 4,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 4: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-pancasila-2",
+    "grade": 4,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 4: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-4-pancasila-3",
+    "grade": 4,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 4: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-matematika-1",
+    "grade": 5,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 5: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-matematika-2",
+    "grade": 5,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 5: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-matematika-3",
+    "grade": 5,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 5: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-bahasa-1",
+    "grade": 5,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 5: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-bahasa-2",
+    "grade": 5,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 5: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-bahasa-3",
+    "grade": 5,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 5: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-ipas-1",
+    "grade": 5,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 5: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-ipas-2",
+    "grade": 5,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 5: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-ipas-3",
+    "grade": 5,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 5: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-pancasila-1",
+    "grade": 5,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 5: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-pancasila-2",
+    "grade": 5,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 5: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-5-pancasila-3",
+    "grade": 5,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 5: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-matematika-1",
+    "grade": 6,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bilangan dan operasi hitung",
+    "summary": "Materi kelas 6: bilangan dan operasi hitung. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bilangan dan operasi hitung.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bilangan dan operasi hitung di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-matematika-2",
+    "grade": 6,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Pecahan, pengukuran, dan perbandingan",
+    "summary": "Materi kelas 6: pecahan, pengukuran, dan perbandingan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar pecahan, pengukuran, dan perbandingan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh pecahan, pengukuran, dan perbandingan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-matematika-3",
+    "grade": 6,
+    "subject": "matematika",
+    "subjectName": "Matematika",
+    "title": "Bangun datar, ruang, dan data",
+    "summary": "Materi kelas 6: bangun datar, ruang, dan data. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bangun datar, ruang, dan data.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bangun datar, ruang, dan data di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-bahasa-1",
+    "grade": 6,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Membaca dan memahami teks",
+    "summary": "Materi kelas 6: membaca dan memahami teks. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar membaca dan memahami teks.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh membaca dan memahami teks di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-bahasa-2",
+    "grade": 6,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Kosakata, kalimat, dan tata bahasa",
+    "summary": "Materi kelas 6: kosakata, kalimat, dan tata bahasa. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar kosakata, kalimat, dan tata bahasa.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh kosakata, kalimat, dan tata bahasa di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-bahasa-3",
+    "grade": 6,
+    "subject": "bahasa",
+    "subjectName": "Bahasa Indonesia",
+    "title": "Menulis, menyunting, dan menyampaikan gagasan",
+    "summary": "Materi kelas 6: menulis, menyunting, dan menyampaikan gagasan. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar menulis, menyunting, dan menyampaikan gagasan.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh menulis, menyunting, dan menyampaikan gagasan di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-ipas-1",
+    "grade": 6,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Makhluk hidup dan lingkungannya",
+    "summary": "Materi kelas 6: makhluk hidup dan lingkungannya. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar makhluk hidup dan lingkungannya.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh makhluk hidup dan lingkungannya di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-ipas-2",
+    "grade": 6,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Energi, gaya, dan perubahan benda",
+    "summary": "Materi kelas 6: energi, gaya, dan perubahan benda. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar energi, gaya, dan perubahan benda.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh energi, gaya, dan perubahan benda di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-ipas-3",
+    "grade": 6,
+    "subject": "ipas",
+    "subjectName": "IPAS",
+    "title": "Bumi, antariksa, dan teknologi",
+    "summary": "Materi kelas 6: bumi, antariksa, dan teknologi. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar bumi, antariksa, dan teknologi.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh bumi, antariksa, dan teknologi di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-pancasila-1",
+    "grade": 6,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Nilai-nilai Pancasila",
+    "summary": "Materi kelas 6: nilai-nilai pancasila. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar nilai-nilai pancasila.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh nilai-nilai pancasila di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-pancasila-2",
+    "grade": 6,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Norma, hak, dan kewajiban",
+    "summary": "Materi kelas 6: norma, hak, dan kewajiban. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar norma, hak, dan kewajiban.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh norma, hak, dan kewajiban di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  },
+  {
+    "id": "m-6-pancasila-3",
+    "grade": 6,
+    "subject": "pancasila",
+    "subjectName": "Pendidikan Pancasila",
+    "title": "Keberagaman, persatuan, dan musyawarah",
+    "summary": "Materi kelas 6: keberagaman, persatuan, dan musyawarah. Pelajari konsep utama, amati contoh di sekitar, lalu kerjakan latihan untuk memeriksa pemahaman.",
+    "keyPoints": [
+      "Pahami pengertian dasar keberagaman, persatuan, dan musyawarah.",
+      "Hubungkan konsep dengan contoh sehari-hari.",
+      "Catat bagian yang masih membingungkan dan ulangi latihan."
+    ],
+    "example": "Contoh kegiatan: temukan satu contoh keberagaman, persatuan, dan musyawarah di lingkungan rumah atau sekolah, lalu jelaskan dengan kalimat sendiri."
+  }
+]

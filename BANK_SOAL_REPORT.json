@@ -1,0 +1,44 @@
+{
+  "product": "QuizLab V6.0",
+  "totalQuestions": 960,
+  "grades": 6,
+  "subjects": [
+    "Matematika",
+    "Bahasa Indonesia",
+    "IPAS",
+    "Pendidikan Pancasila"
+  ],
+  "perGradeSubject": 40,
+  "types": {
+    "mc": 480,
+    "tf": 240,
+    "matching": 240
+  },
+  "distribution": "20 pilihan ganda + 10 benar/salah + 10 matching per kelas-mata pelajaran",
+  "groups": {
+    "kelas_1_matematika": 40,
+    "kelas_1_bahasa": 40,
+    "kelas_1_ipas": 40,
+    "kelas_1_pancasila": 40,
+    "kelas_2_matematika": 40,
+    "kelas_2_bahasa": 40,
+    "kelas_2_ipas": 40,
+    "kelas_2_pancasila": 40,
+    "kelas_3_matematika": 40,
+    "kelas_3_bahasa": 40,
+    "kelas_3_ipas": 40,
+    "kelas_3_pancasila": 40,
+    "kelas_4_matematika": 40,
+    "kelas_4_bahasa": 40,
+    "kelas_4_ipas": 40,
+    "kelas_4_pancasila": 40,
+    "kelas_5_matematika": 40,
+    "kelas_5_bahasa": 40,
+    "kelas_5_ipas": 40,
+    "kelas_5_pancasila": 40,
+    "kelas_6_matematika": 40,
+    "kelas_6_bahasa": 40,
+    "kelas_6_ipas": 40,
+    "kelas_6_pancasila": 40
+  }
+}

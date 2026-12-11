@@ -1,0 +1,7 @@
+const KEY='quizlab-v6-state';
+const fresh=()=>({version:6,profile:{name:'Learner',title:'Rookie',avatar:'L',theme:'dark',reducedMotion:false},xp:0,coins:120,seasonXP:0,quizCount:0,correct:0,answered:0,studyCount:0,history:[],skillXP:{matematika:0,bahasa:0,ipas:0,pancasila:0},inventory:[],equipped:{title:'Rookie',frame:'Default'},achievements:[],flags:[],bookmarks:[],mistakes:[],completedMaterials:[],questDate:null,questClaims:[],claimedMilestones:[],streak:0,lastStudyDate:null,settings:{reminders:false,largeText:false},quests:{quiz:0,material:0,flashcard:0}});
+export function loadState(){try{const raw=localStorage.getItem(KEY);if(!raw)return fresh();return {...fresh(),...JSON.parse(raw),profile:{...fresh().profile,...(JSON.parse(raw).profile||{})},settings:{...fresh().settings,...(JSON.parse(raw).settings||{})},skillXP:{...fresh().skillXP,...(JSON.parse(raw).skillXP||{})}};}catch{return fresh();}}
+export function saveState(state){try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch{return false;}}
+export function resetState(){const s=fresh();saveState(s);return s;}
+export function exportState(state){return JSON.stringify({app:'QuizLab V6.0',exportedAt:new Date().toISOString(),state},null,2);}
+export function importState(raw){const parsed=JSON.parse(raw);const incoming=parsed.state||parsed;if(!incoming||typeof incoming!=='object'||!('xp'in incoming))throw new Error('File backup tidak valid.');const merged={...fresh(),...incoming,profile:{...fresh().profile,...incoming.profile}};saveState(merged);return merged;}
