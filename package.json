@@ -3,5 +3,27 @@
   "version": "6.0.0",
   "private": true,
   "type": "module",
-  "description": "QuizLab V6.0 single-directory learning app"
+  "description": "QuizLab V6.0 single-directory learning app",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luthfi-cloud/QUIZLAB-V6.0.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/luthfi-cloud/QUIZLAB-V6.0/issues"
+  },
+  "homepage": "https://github.com/luthfi-cloud/QUIZLAB-V6.0#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  }
 }
