@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090f20">
+  <meta name="description" content="QuizLab V6.0 — belajar, berkembang, dan berkompetisi secara sehat.">
+  <title>QuizLab V6.0 — Learning Universe</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="QuizLab Home">
+        <img src="./icon-192.png" alt="">
+        <span>Quiz<span class="accent">Lab</span><small>LEARNING UNIVERSE · V6.0</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button data-page="home" class="nav-item active"><span class="nav-ico">⌂</span><span>Dashboard</span></button>
+        <button data-page="learn" class="nav-item"><span class="nav-ico">▤</span><span>Learn & Practice</span></button>
+        <button data-page="quests" class="nav-item"><span class="nav-ico">⚑</span><span>Quest Board</span></button>
+        <button data-page="skills" class="nav-item"><span class="nav-ico">✧</span><span>Skill Tree</span></button>
+      </nav>
+      <div class="side-label">COLLECTION</div>
+      <nav class="nav-list">
+        <button data-page="achievements" class="nav-item"><span class="nav-ico">◇</span><span>Achievements</span></button>
+        <button data-page="shop" class="nav-item"><span class="nav-ico">✦</span><span>Reward Shop</span></button>
+        <button data-page="seasons" class="nav-item"><span class="nav-ico">◷</span><span>Season Journey</span></button>
+      </nav>
+      <div class="side-label">ACCOUNT</div>
+      <nav class="nav-list">
+        <button data-page="profile" class="nav-item"><span class="nav-ico">◉</span><span>Player Profile</span></button>
+        <button data-page="statistics" class="nav-item"><span class="nav-ico">▥</span><span>Analytics</span></button>
+        <button data-page="social" class="nav-item"><span class="nav-ico">◎</span><span>Social & Battle</span></button>
+        <button data-page="settings" class="nav-item"><span class="nav-ico">⚙</span><span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span>
+        <div><b>LOCAL LEARNING MODE</b><small>Online services need setup</small></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="heading-group">
+          <div class="eyebrow" id="pageEyebrow">LEARN · PROGRESS · EVOLVE</div>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="top-actions">
+          <div class="currency"><span>✧</span><b id="topXP">0 XP</b></div>
+          <div class="currency coin"><span>◈</span><b id="topCoins">0</b></div>
+          <button class="avatar-mini" data-page="profile" aria-label="Buka profil">L</button>
+        </div>
+      </header>
+
+      <main id="app" class="page-content" aria-live="polite">
+        <div class="loading-card"><div class="spinner"></div><p>Menyiapkan ruang belajar...</p></div>
+      </main>
+
+      <footer class="footer">QUIZLAB V6.0 <span>•</span> DIBUAT OLEH LUTHFI <span>•</span> LEARN. PROGRESS. COMPETE. EVOLVE.</footer>
+    </main>
+  </div>
+
+  <nav id="mobileNav" class="mobile-nav" aria-label="Navigasi mobile">
+    <button data-page="home" class="active"><span>⌂</span>Home</button>
+    <button data-page="learn"><span>▤</span>Learn</button>
+    <button data-page="quests"><span>⚑</span>Quests</button>
+    <button data-page="skills"><span>✧</span>Skills</button>
+    <button data-page="profile"><span>◉</span>Profile</button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "QuizLab V6.0 — Learning Universe (Flat Edition)",
+  "version": "6.0.0-flat",
+  "build_date": "2026-12-11",
+  "structure": "single-directory; no subfolders",
+  "question_count": 960,
+  "material_count": 72,
+  "question_distribution": {
+    "multiple_choice": 480,
+    "true_false": 240,
+    "matching_pairs": 240
+  },
+  "local_features": [
+    "dashboard", "practice mode", "exam mode", "exam timer", "question randomization",
+    "answer review and explanations", "retry", "mistake learning", "materials",
+    "material search", "bookmarks", "flashcards", "learning path", "adaptive suggestions",
+    "XP", "levels", "coins", "skill tree", "daily and weekly quests", "achievements",
+    "reward shop", "inventory", "season progress", "streak", "statistics", "profile",
+    "backup and restore", "PWA and offline cache"
+  ],
+  "backend_features_requiring_setup": [
+    "account authentication", "cross-device sync", "global leaderboard", "friends",
+    "study groups", "real-time quiz battles", "AI tutor and AI generation"
+  ]
+}

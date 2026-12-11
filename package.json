@@ -1,0 +1,7 @@
+{
+  "name": "quizlab-v6-flat",
+  "version": "6.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuizLab V6.0 single-directory learning app"
+}

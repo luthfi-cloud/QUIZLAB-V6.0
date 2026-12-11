@@ -1,0 +1,12 @@
+{
+  "total_questions": 960,
+  "questions_per_grade_subject": 40,
+  "combinations": 24,
+  "by_type": {
+    "mc": 480,
+    "tf": 240,
+    "matching": 240
+  },
+  "materials": 72,
+  "note": "Generated educational practice bank; review against the current school curriculum before formal assessment."
+}
